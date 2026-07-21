@@ -2667,41 +2667,14 @@ function claimVisualGift(name, caption, imageUrl, stickerEmoji) {
     deployFloatingSparks(10);
 }
 
-// Page 11 Custom Wrapped Gift Unwrapping System
-let finalGiftOpened = false;
-function unwrapFinalGift() {
-    const giftIcon = document.getElementById('final-gift-icon');
-    const giftLabel = document.getElementById('final-gift-label');
-    const giftContent = document.getElementById('unwrapped-gift-content');
-    const container = document.querySelector('.cute-gift-space');
-    
-    if (!finalGiftOpened) {
-        finalGiftOpened = true;
-        
-        triggerGlitterBurst(65);
-        deployFloatingSparks(12);
-        
-        if (container) {
-            container.style.transform = "scale(1.15)";
-            container.style.border = "2px solid #ff4081";
-            setTimeout(() => { container.style.transform = "none"; }, 300);
-        }
-        
-        if (giftIcon) giftIcon.style.display = 'none';
-        if (giftLabel) giftLabel.style.display = 'none';
-        if (giftContent) {
-            giftContent.style.display = 'flex';
-        }
-    } else {
-        triggerGlitterBurst(20);
-    }
-}
-
-// Age counter
+// Updated Age Calculator aligned with Pakistan Standard Time (PKT - UTC+5)
 function calculateAge() {
-    const birthDate = new Date(2026,6,22,23,59,59);
+    // Birth date set to November 2, 2007 at 00:00:00 PKT (UTC+5)
+    const birthDate = new Date("2007-11-02T00:00:00+05:00");
     const now = new Date();
-    const diff = now - birthDate;
+    
+    // Calculate difference in milliseconds
+    const diff = Math.max(0, now - birthDate);
 
     const years = Math.floor(diff / (1000 * 60 * 60 * 24 * 365.25));
     const months = Math.floor((diff % (1000 * 60 * 60 * 24 * 365.25)) / (1000 * 60 * 60 * 24 * 30.4375));
