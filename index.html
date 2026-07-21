@@ -2581,57 +2581,58 @@ function claimVisualGift(name, caption, imageUrl, stickerEmoji) {
     document.body.appendChild(popup);
     deployFloatingSparks(10);
 }
-
 function calculateAge() {
 
-    // Pakistan Time (UTC+5)
+    // Pakistan Time
     const now = new Date();
-    const pktNow = new Date(
+    const current = new Date(
         now.toLocaleString("en-US", { timeZone: "Asia/Karachi" })
     );
 
-    const birthDate = new Date(2007, 6, 22, 0, 0, 0); // 22 July 2007 12:00 AM
+    const birth = new Date(2007, 6, 22, 0, 0, 0); // 22 July 2007
 
-    // Current year's birthday (12:00 AM)
-    const thisYearBirthday = new Date(
-        pktNow.getFullYear(),
-        6,
-        22,
-        0,
-        0,
-        0
-    );
+    let years = current.getFullYear() - birth.getFullYear();
+    let months = current.getMonth() - birth.getMonth();
+    let days = current.getDate() - birth.getDate();
 
-    let years;
+    let hours = current.getHours() - birth.getHours();
+    let minutes = current.getMinutes() - birth.getMinutes();
+    let seconds = current.getSeconds() - birth.getSeconds();
 
-    if (pktNow >= thisYearBirthday) {
-        // Birthday has arrived
-        years = pktNow.getFullYear() - 2007;
-    } else {
-        // Birthday not yet arrived
-        years = pktNow.getFullYear() - 2007 - 1;
+    if (seconds < 0) {
+        seconds += 60;
+        minutes--;
     }
 
-    let months = 0;
-    let weeks = 0;
-    let days = 0;
-
-    let hours = pktNow.getHours();
-    let minutes = pktNow.getMinutes();
-    let seconds = pktNow.getSeconds();
-
-    // Exactly at birthday (22 July 12:00:00 AM)
-    if (
-        pktNow.getMonth() === 6 &&
-        pktNow.getDate() === 22 &&
-        hours === 0 &&
-        minutes === 0 &&
-        seconds === 0
-    ) {
-        hours = 0;
-        minutes = 0;
-        seconds = 0;
+    if (minutes < 0) {
+        minutes += 60;
+        hours--;
     }
+
+    if (hours < 0) {
+        hours += 24;
+        days--;
+    }
+
+    if (days < 0) {
+        const prevMonth = new Date(
+            current.getFullYear(),
+            current.getMonth(),
+            0
+        ).getDate();
+
+        days += prevMonth;
+        months--;
+    }
+
+    if (months < 0) {
+        months += 12;
+        years--;
+    }
+
+    // Weeks + Remaining Days
+    const weeks = Math.floor(days / 7);
+    days = days % 7;
 
     const timeUnits = [
         { label: "Years", value: years },
@@ -2644,20 +2645,19 @@ function calculateAge() {
     ];
 
     const container = document.getElementById("age-container");
+    container.innerHTML = "";
 
-    if (container) {
-        container.innerHTML = "";
-
-        timeUnits.forEach(unit => {
-            const box = document.createElement("div");
-            box.className = "age-box";
-            box.innerHTML = `
-                <span>${unit.value}</span>
-                <span style="font-size:10px;margin-top:3px;">${unit.label}</span>
-            `;
-            container.appendChild(box);
-        });
-    }
+    timeUnits.forEach(unit => {
+        const box = document.createElement("div");
+        box.className = "age-box";
+        box.innerHTML = `
+            <span>${unit.value}</span>
+            <span style="font-size:10px;margin-top:3px;">
+                ${unit.label}
+            </span>
+        `;
+        container.appendChild(box);
+    });
 }
 setInterval(calculateAge, 1000);
 
