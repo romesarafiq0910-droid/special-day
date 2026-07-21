@@ -322,9 +322,9 @@
         }
 
         .gif-carousel, .video-carousel {
-            width: 310px; /* Increased from 280px for a more immersive layout */
-            max-width: 70vw; /* Adapts dynamically to extremely small viewports */
-            height: 330px; /* Increased height to account for larger media */
+            width: 310px;
+            max-width: 70vw;
+            height: 330px;
             overflow: hidden;
             position: relative;
             border-radius: 20px;
@@ -355,7 +355,7 @@
 
         .gif-card img, .video-card video {
             width: 100%;
-            height: 220px; /* Height increased from 180px for slightly larger video display */
+            height: 220px;
             object-fit: cover;
             border-radius: 15px;
             background: #102329;
@@ -520,7 +520,6 @@
             box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
             border: 2px solid #64ffda;
             
-            /* Visual Unique Style */
             background-image: radial-gradient(#b2dfdb 1.5px, transparent 1.5px);
             background-size: 15px 15px;
 
@@ -533,7 +532,6 @@
             font-weight: 500;
             line-height: 1.4;
 
-            /* Slide/Swipe Transitions */
             opacity: 0;
             transform: scale(0.9) translateY(10px);
             transition: transform 0.6s cubic-bezier(0.25, 0.8, 0.25, 1), opacity 0.6s ease;
@@ -560,7 +558,6 @@
             z-index: 5;
         }
 
-        /* Swipe-out animation state */
         .letter.swiped {
             opacity: 0;
             transform: translateX(-150%) rotate(-15deg);
@@ -611,7 +608,6 @@
             100% { transform: translateY(100vh) rotate(360deg); opacity: 0; }
         }
 
-        /* GLITTER SPARKS FALL ANIMATION */
         .glitter {
             position: fixed;
             top: -20px;
@@ -698,7 +694,7 @@
             height: 100%;
             z-index: 2;
             cursor: pointer;
-            touch-action: none; /* Prevents background scrolling while scratching on mobile */
+            touch-action: none;
         }
 
         /* POP-UP MODAL STYLING */
@@ -769,7 +765,6 @@
             z-index: 2;
         }
 
-        /* Cake Frosting and Top layer */
         .cake::before {
             content: '';
             position: absolute;
@@ -788,7 +783,6 @@
             box-shadow: 0 4px 10px rgba(255,255,255,0.4);
         }
 
-        /* Birthday Candle on Cake */
         .candle {
             position: absolute;
             bottom: 95px;
@@ -802,7 +796,6 @@
             z-index: 3;
         }
 
-        /* Flickering Candle Flame */
         .flame {
             position: absolute;
             top: -18px;
@@ -826,7 +819,6 @@
             display: none !important;
         }
 
-        /* smoke drifting up when candle is blown */
         .cake-smoke {
             position: absolute;
             top: 50px;
@@ -847,7 +839,7 @@
             100% { transform: translateX(-50%) translateY(-50px) scale(2.2); opacity: 0; }
         }
 
-        /* ===== NEW PAGE 7: DUAS & PLAYFUL THOUGHTS JAR ===== */
+        /* ===== PAGE 7: DUAS & PLAYFUL THOUGHTS JAR ===== */
         .jar-container {
             position: relative;
             display: flex;
@@ -858,7 +850,6 @@
             margin: 10px 0;
         }
 
-        /* Stylized CSS Glass Jar */
         .glass-jar {
             width: 120px;
             height: 150px;
@@ -884,7 +875,6 @@
             90% { transform: rotate(3deg) scale(1.02); }
         }
 
-        /* Jar lid */
         .jar-lid {
             width: 80px;
             height: 20px;
@@ -897,7 +887,6 @@
             transform: translateX(-50%);
         }
 
-        /* Cute decorative ribbon on the jar */
         .jar-ribbon {
             width: 100%;
             height: 10px;
@@ -917,7 +906,6 @@
             font-size: 14px;
         }
 
-        /* Glowing tag on the jar */
         .jar-tag {
             position: absolute;
             bottom: 25px;
@@ -954,7 +942,7 @@
             line-height: 1.4;
         }
 
-        /* PAGE 8 CUTE STYLING ANIMATIONS */
+        /* PAGE 8 STYLING */
         @keyframes hueRotate {
             0% { filter: hue-rotate(0deg); }
             100% { filter: hue-rotate(360deg); }
@@ -968,7 +956,6 @@
             50% { transform: translateY(-15px) scale(1.05); }
         }
 
-        /* BALLOON LAUNCH EFFECT CSS */
         .balloon {
             position: fixed;
             bottom: -150px;
@@ -1006,7 +993,6 @@
             100% { margin-left: 12px; }
         }
 
-        /* ===== FLOATING SPARKS & POLAROID MEMORY CARDS CSS ===== */
         .floating-item {
             position: fixed;
             bottom: -150px;
@@ -1048,7 +1034,6 @@
             100% { transform: rotate(360deg); }
         }
 
-        /* CORNER GIFT BUTTON STYLING */
         .gift-corner-btn {
             position: absolute;
             top: 20px;
@@ -1065,7 +1050,6 @@
             transform: scale(1.2);
         }
 
-        /* INTERACTIVE GIFT HINT BUBBLE STYLING */
         .gift-hint-bubble {
             position: absolute;
             top: 75px;
@@ -1154,7 +1138,6 @@
             }
         }
 
-        /* EXTRA SAFETY FOR ULTRA-SHORT DISPLAYS */
         @media (max-height: 680px) {
             .page {
                 padding: 10px 10px !important;
@@ -1320,7 +1303,6 @@
             <div style="width: 46px; height: 46px; margin: 15px 12px;" class="grid-spacer"></div>
         </div>
 
-        <!-- Password Hint Block -->
         <div style="text-align: center; margin: 5px 0;">
             <button class="next-btn" style="padding: 6px 15px; font-size: 0.8rem; background: linear-gradient(45deg, #00bfa5, #64ffda); color: #051216; margin: 0;" onclick="generatePasswordHint()">Generate Hint 🔑</button>
             <p id="generator-output" style="font-size: 0.8rem; color: #64ffda; margin: 4px 0 0 0; min-height: 15px; font-weight: bold;"></p>
@@ -1366,7 +1348,6 @@
     <h1 style="font-size: 1.8em; margin: 10px 0 5px 0; background: linear-gradient(45deg, #64ffda, #ffffff); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Kuch khata kuch mitha😋</h1>
 
     <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; flex-grow: 1; width: 100%;">
-        <!-- GIF CAROUSEL -->
         <div class="carousel-outer">
             <button class="carousel-btn" onclick="prevGif()">‹</button>
             <div class="gif-carousel">
@@ -1428,72 +1409,55 @@
     <h1 style="font-size: 1.8em; margin: 10px 0 5px 0; background: linear-gradient(45deg, #64ffda, #ffffff); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Meri Jan K liye🎥</h1>
 
     <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; flex-grow: 1; width: 100%;">
-        <!-- VIDEO CAROUSEL -->
         <div class="carousel-outer">
             <button class="carousel-btn" onclick="prevVideo()">‹</button>
             <div class="video-carousel">
                 <div class="video-track" id="videoTrack">
-                    <!-- New Video Section -->
                     <div class="video-card">
                         <video src="https://files.catbox.moe/hw8ivo.mp4" controls preload="metadata" playsinline></video>
-                          </div>
-                    <!-- Video 1 (Captions Removed) -->
+                    </div>
                     <div class="video-card">
                         <video src="https://files.catbox.moe/l5ppn8.mp4" controls preload="metadata" playsinline></video>
                     </div>
-                    <!-- Video 2 (Captions Removed) -->
                     <div class="video-card">
                         <video src="https://files.catbox.moe/zp84vm.mp4" controls preload="metadata" playsinline></video>
                     </div>
-                    <!-- Video 3 (Captions Removed) -->
                     <div class="video-card">
                         <video src="https://files.catbox.moe/h3um7q.mp4" controls preload="metadata" playsinline></video>
                     </div>
-                    <!-- Video 4 (Captions Removed) -->
                     <div class="video-card">
                         <video src="https://files.catbox.moe/ltuz8d.mp4" controls preload="metadata" playsinline></video>
                     </div>
-                    <!-- Video 5 (Captions Removed) -->
                     <div class="video-card">
                         <video src="https://files.catbox.moe/24geav.mp4" controls preload="metadata" playsinline></video>
                     </div>
-                    <!-- Video 6 (Captions Removed) -->
                     <div class="video-card">
                         <video src="https://files.catbox.moe/1zten9.mp4" controls preload="metadata" playsinline></video>
                     </div>
-                    <!-- Video 7 (Captions Removed) -->
                     <div class="video-card">
                         <video src="https://files.catbox.moe/ok6ilg.mp4" controls preload="metadata" playsinline></video>
                     </div>
-                    <!-- Video 8 (Captions Removed) -->
                     <div class="video-card">
                         <video src="https://files.catbox.moe/njj71w.mp4" controls preload="metadata" playsinline></video>
                     </div>
-                    <!-- Video 9 (Captions Removed) -->
                     <div class="video-card">
                         <video src="https://files.catbox.moe/391pf3.mp4" controls preload="metadata" playsinline></video>
                     </div>
-                    <!-- Video 10 (Captions Removed) -->
                     <div class="video-card">
                         <video src="https://files.catbox.moe/f8kul9.mp4" controls preload="metadata" playsinline></video>
                     </div>
-                    <!-- Video 11 (Captions Removed) -->
                     <div class="video-card">
                         <video src="https://files.catbox.moe/kyvcdg.mp4" controls preload="metadata" playsinline></video>
                     </div>
-                    <!-- Video 12 (Captions Removed) -->
                     <div class="video-card">
                         <video src="https://files.catbox.moe/muw0rg.mp4" controls preload="metadata" playsinline></video>
                     </div>
-                     <!-- Video 13 (Captions Removed) -->
                     <div class="video-card">
                         <video src="https://files.catbox.moe/dnfofa.mp4" controls preload="metadata" playsinline></video>
                     </div>
-                     <!-- Video 14 (Captions Removed) -->
                     <div class="video-card">
                         <video src="https://files.catbox.moe/6d75dn.mp4" controls preload="metadata" playsinline></video>
                     </div>
-                     <!-- Video 15 (Captions Removed) -->
                     <div class="video-card">
                         <video src="https://files.catbox.moe/potvag.mp4" controls preload="metadata" playsinline></video>
                     </div>
@@ -1523,7 +1487,6 @@
                     <div class="envelope-flap"></div>
                     <div class="envelope-text">Click Me! ✉️</div>
                     <div class="letters-stack" id="lettersStack">
-                        <!-- 10 SWIPING CARDS -->
                         <div class="letter active" onclick="nextLetter(event)">
                             <span class="card-badge">💌 1/10</span>
                             <p>Happy Birthday meri best friend! 🎉<br>
@@ -1597,25 +1560,20 @@
     </div>
 
     <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; flex-grow: 1; width: 100%;">
-        <!-- Canvas Container -->
         <div class="scratch-container">
-            <!-- Beneath layer (The message revealed when scratched) -->
             <div class="scratch-reveal">
                 <h3>Best Friend Forever 🤝</h3>
                 <p style="font-style: italic;">"You are more than just a great friend—you are my human diary, my laughter therapy, and my favorite chaos."</p>
             </div>
-            <!-- Scratch coating canvas layer -->
             <canvas id="scratchCanvas" width="300" height="200" style="touch-action: none;"></canvas>
         </div>
         
-        <!-- Gesture Hints & Star Interaction -->
         <div style="text-align: center; margin-top: 15px;">
             <div id="magic-star" onclick="clickStar()" style="font-size: 2.5rem; cursor: pointer; display: inline-block; transition: transform 0.15s ease; filter: drop-shadow(0 0 8px #64ffda); user-select: none;">⭐</div>
             <p id="star-hint" style="font-size: 0.85rem; color: #64ffda; margin: 5px 0 0 0; font-weight: 500; transition: color 0.3s ease;">✨ Tap the star 5 times to reveal the secret! ✨</p>
         </div>
     </div>
 
-    <!-- Modal Pop-Up after scratching -->
     <div id="scratch-modal" class="modal">
         <div class="modal-content">
             <h2>🎉 Surprise Reveal! 🎉</h2>
@@ -1642,21 +1600,16 @@
     </div>
 
     <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; flex-grow: 1; width: 100%;">
-        <!-- Visual Cake Area -->
         <div class="cake-container">
-            <!-- Rising smoke after blowout -->
             <div class="cake-smoke" id="cakeSmoke"></div>
-            <!-- Flickering flame candle -->
             <div class="candle">
                 <div class="flame" id="cakeFlame" onclick="blowCandle()"></div>
             </div>
-            <!-- 3D CSS style Cake -->
             <div class="cake">
                 <div class="cake-frosting"></div>
             </div>
         </div>
 
-        <!-- Final Message (Hidden initially, reveals when candle is blown) -->
         <div id="final-cake-wish" style="display: none; text-align: center; max-width: 420px; padding: 15px; background: rgba(255, 255, 255, 0.05); border-radius: 15px; border: 1px solid rgba(100,255,218,0.3); margin: 10px 0; animation: fadeIn 1s forwards;">
             <h3 style="color: #64ffda; margin-top: 0; text-shadow: 0 0 10px rgba(100,255,218,0.5);">✨ Wish Locked! ✨</h3>
             <p style="font-size: 0.9rem; line-height: 1.5; margin-bottom: 15px; color: #e0f7fa;">
@@ -1680,7 +1633,6 @@
     </div>
 
     <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; flex-grow: 1; width: 100%;">
-        <!-- Visual Interactive Glass Jar -->
         <div class="jar-container" onclick="shakeDuaJar()">
             <div class="glass-jar" id="duaJar">
                 <div class="jar-lid"></div>
@@ -1689,7 +1641,6 @@
             </div>
         </div>
 
-        <!-- Output Box for Duas and Roasts -->
         <div id="dua-output-box" class="dua-output-box">
             Tap the jar to open your blessings... 🎁
         </div>
@@ -1703,15 +1654,12 @@
 
 <!-- PAGE 10: FINAL CUTE CELEBRATION -->
 <div id="page8" class="page">
-    <!-- Floating Pulsing Gift Box in the Corner -->
     <div class="gift-corner-btn" onclick="openGiftModal()" title="Open Virtual Gifts!">🎁</div>
-    <!-- Playful mobile-friendly hint bubble pointing up to the gift box -->
     <div id="gift-hint-bubble" class="gift-hint-bubble">👉 TAP ME! Vouchers inside, dummy! 🎁</div>
 
     <div class="final-wish-container" style="text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center; flex-grow: 1; max-width: 480px; margin: auto;">
         <h1 class="animated-hbd" style="font-size: 2.5rem; margin-bottom: 15px; background: linear-gradient(45deg, #ff4081, #64ffda, #00e5ff, #ffd700); -webkit-background-clip: text; -webkit-text-fill-color: transparent; animation: hueRotate 6s linear infinite, glowPulse 2s ease-in-out infinite alternate; text-shadow: 0 0 20px rgba(100,255,218,0.4);">✨ HAPPY BIRTHDAY! ✨</h1>
         
-        <!-- Floating CSS Pulse Heart Box -->
         <div class="cute-heart-box" style="position: relative; width: 100px; height: 100px; margin: 15px 0; animation: bounceFloat 3s ease-in-out infinite;">
             <div class="heart-shape" style="position: absolute; width: 60px; height: 60px; background: #ff4081; transform: rotate(-45deg); top: 20px; left: 20px; box-shadow: 0 0 25px rgba(255, 64, 129, 0.8);"></div>
             <div class="heart-circle-1" style="position: absolute; width: 60px; height: 60px; background: #ff4081; border-radius: 50%; top: -10px; left: 20px; box-shadow: 0 -5px 15px rgba(255, 64, 129, 0.5);"></div>
@@ -1728,7 +1676,6 @@
             </p>
         </div>
 
-        <!-- Dynamic balloon & bestie memory trigger -->
         <button class="next-btn" onclick="triggerSurpriseBurst()" style="margin: 0; background: linear-gradient(45deg, #ff4081, #ffd700); color: #ffffff; text-shadow: 0 1px 2px rgba(0,0,0,0.5);">Surprise! 🎁🎉</button>
     </div>
 
@@ -1745,7 +1692,6 @@
         <h1 style="font-size: 2.2rem; background: linear-gradient(45deg, #64ffda, #ff4081, #ffd700); -webkit-background-clip: text; -webkit-text-fill-color: transparent; filter: drop-shadow(0 0 12px rgba(100,255,218,0.3)); margin-bottom: 5px;">so Jani, Happiest Landing Day 🚀✨</h1>
         <p style="font-size: 1.1rem; color: #ffd700; font-weight: bold; margin: 0 0 15px 0; text-shadow: 0 0 8px rgba(255,215,0,0.4);">Many, many, many wishes to you! 💖</p>
         
-        <!-- Central Wishes Card -->
         <div class="finale-card" style="background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(15px); border-radius: 20px; padding: 20px; border: 2px solid rgba(100,255,218,0.3); box-shadow: 0 10px 30px rgba(100,255,218,0.2); width: 100%; margin-bottom: 15px;">
             <p style="font-size: 0.95rem; line-height: 1.5; color: #e0f7fa; margin: 0 0 10px 0;">
                 "Is khubsurat landing day par, main tumhare liye dher saari hansi, asmaan jitni khushiyan aur har kaam me behtareen kamyabi ki dua karti hoon. Tum hamesha aise hi stars ki tarah chamakti raho aur rote hue bhi hansi ka bahaana dhoondti raho!" ⭐✨
@@ -1755,9 +1701,7 @@
             </p>
         </div>
 
-        <!-- Cute Virtual Wrapped Gift Box -->
         <div class="cute-gift-space" onclick="unwrapFinalGift()" style="position: relative; width: 140px; height: 140px; margin: 10px 0; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; background: rgba(255,255,255,0.05); border: 2px dashed #64ffda; border-radius: 15px; padding: 10px; transition: transform 0.3s ease, box-shadow 0.3s ease; user-select: none;">
-            
             <div id="final-gift-icon" style="font-size: 3.5rem; animation: bounceFloat 2s ease-in-out infinite;">🎁</div>
             <span id="final-gift-label" style="font-size: 0.8rem; color: #64ffda; font-weight: bold; margin-top: 5px;">Tap to Open Gift!</span>
             
@@ -1765,7 +1709,7 @@
                 <span style="font-size: 1.8rem; margin-bottom: 2px;">🎁✨</span>
                 <h4 style="margin: 0; font-size: 0.85rem; color: #ff4081; font-weight: bold;">Chota Sa Surprise!</h4>
                 <p style="font-size: 0.7rem; margin: 4px 0 0 0; line-height: 1.3; font-weight: 500;">
-                   Aik lays  meri taraf se paki! 😁🍽️🛍️
+                   Aik lays meri taraf se paki! 😁🍽️🛍️
                 </p>
             </div>
         </div>
@@ -1785,8 +1729,6 @@
         <p style="font-size: 0.85rem; opacity: 0.9; margin-bottom: 15px;">Tap on any voucher to reveal your surprise gift image and caption!</p>
         
         <div class="gift-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 15px 0;">
-            
-            <!-- Gift Item 1: Hug Voucher -->
             <div class="gift-item" onclick="claimVisualGift('Hug Gift 🫂', 'This is a Hug Gift, which can be taken whenever you need warmth or a little comfort! 🤗❤️', 'https://media3.giphy.com/media/v1.Y2lkPTZjMDliOTUybzVvNzhnYjMyZXlxbWVkNmQwMjBndHQzZndmcWxiYnY0M3EzM3EyaCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/IzXiddo2twMmdmU8Lv/giphy.gif', '🫂')" style="position: relative; background: rgba(255,255,255,0.05); border: 2px solid rgba(100,255,218,0.3); border-radius: 12px; padding: 15px; cursor: pointer; transition: all 0.2s; overflow: hidden; display: flex; flex-direction: column; justify-content: center; align-items: center; min-height: 150px;">
                 <span style="position: absolute; top: 5px; right: 5px; background: #ff4081; color: white; font-size: 0.6rem; font-weight: bold; padding: 2px 6px; border-radius: 8px;">HUG 🫂</span>
                 <div style="font-size: 0.65rem; color: #ff4081; text-transform: uppercase; font-weight: bold; text-align: center; margin-bottom: 5px;">TAP TO REDEEM</div>
@@ -1794,7 +1736,6 @@
                 <div style="font-size: 0.85rem; font-weight: bold; color: #64ffda;">Hug Voucher</div>
             </div>
             
-            <!-- Gift Item 2: Kiss Voucher -->
             <div class="gift-item" onclick="claimVisualGift('Kiss Gift ', 'This is a kiss gift, which can be taken when you are sad to make your mood instantly better! (is sy acha to tmhary liye kuch hona nhi hn hn na😏😒)💖', 'https://i.pinimg.com/originals/6a/27/1a/6a271a8c188d2262442489efde172d16.gif', '😘')" style="position: relative; background: rgba(255,255,255,0.05); border: 2px solid rgba(100,255,218,0.3); border-radius: 12px; padding: 15px; cursor: pointer; transition: all 0.2s; overflow: hidden; display: flex; flex-direction: column; justify-content: center; align-items: center; min-height: 150px;">
                 <span style="position: absolute; top: 5px; right: 5px; background: #00e5ff; color: #0c2b33; font-size: 0.6rem; font-weight: bold; padding: 2px 6px; border-radius: 8px;">KISS </span>
                 <div style="font-size: 0.65rem; color: #ff4081; text-transform: uppercase; font-weight: bold; text-align: center; margin-bottom: 5px;">TAP TO REDEEM</div>
@@ -1802,7 +1743,6 @@
                 <div style="font-size: 0.85rem; font-weight: bold; color: #64ffda;">Kiss Voucher</div>
             </div>
             
-            <!-- Gift Item 3: Proposal Voucher -->
             <div class="gift-item" onclick="claimVisualGift('Proposal Gift 💍', 'This is a Proposal Gift, confirming a lifetime commitment of being your favorite partner-in-crime! 💍💫', 'https://media.tenor.com/WHc5Ev8K4AoAAAAM/bubu-dudu-bride.gif', '💍')" style="position: relative; background: rgba(255,255,255,0.05); border: 2px solid rgba(100,255,218,0.3); border-radius: 12px; padding: 15px; cursor: pointer; transition: all 0.2s; overflow: hidden; display: flex; flex-direction: column; justify-content: center; align-items: center; min-height: 150px;">
                 <span style="position: absolute; top: 5px; right: 5px; background: #ffd700; color: #0c2b33; font-size: 0.6rem; font-weight: bold; padding: 2px 6px; border-radius: 8px;">PROPOSE 💍</span>
                 <div style="font-size: 0.65rem; color: #ff4081; text-transform: uppercase; font-weight: bold; text-align: center; margin-bottom: 5px;">TAP TO REDEEM</div>
@@ -1810,14 +1750,12 @@
                 <div style="font-size: 0.85rem; font-weight: bold; color: #64ffda;">Proposal Voucher</div>
             </div>
             
-            <!-- Gift Item 4: Outing Voucher -->
             <div class="gift-item" onclick="claimVisualGift('Outing Gift 🚗', 'This is an Outing Gift, redeemable for an amazing day of adventure, gossips, and delicious food! 🚗🍕', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREAGHpy0rUsoPSiCvHrf8Z_kP277OOtxvtgA&s', '🚗')" style="position: relative; background: rgba(255,255,255,0.05); border: 2px solid rgba(100,255,218,0.3); border-radius: 12px; padding: 15px; cursor: pointer; transition: all 0.2s; overflow: hidden; display: flex; flex-direction: column; justify-content: center; align-items: center; min-height: 150px;">
                 <span style="position: absolute; top: 5px; right: 5px; background: #64ffda; color: #0c2b33; font-size: 0.6rem; font-weight: bold; padding: 2px 6px; border-radius: 8px;">OUTING 🚗</span>
                 <div style="font-size: 0.65rem; color: #ff4081; text-transform: uppercase; font-weight: bold; text-align: center; margin-bottom: 5px;">TAP TO REDEEM</div>
                 <div style="font-size: 2.2rem; margin: 5px 0;">🚗</div>
                 <div style="font-size: 0.85rem; font-weight: bold; color: #64ffda;">Outing Voucher</div>
             </div>
-            
         </div>
         
         <button class="next-btn" onclick="closeGiftModal()" style="margin-top: 10px; padding: 8px 25px; font-size: 0.95rem;">Close Drawer ✖️</button>
@@ -1879,11 +1817,9 @@ function submitPassword() {
     if (input.value === '2024') {
         triggerGlitterBurst(45);
         
-        // Hide Page 1, Show Page 2 (Scanning)
         hideAllPages();
         document.getElementById('scanningPage').classList.add('active');
         
-        // Start scanning logs typing animation
         startScanning();
     } else {
         errorMsg.innerText = "ACCESS DENIED: INVALID PIN";
@@ -1897,7 +1833,6 @@ function submitPassword() {
     }
 }
 
-// Password hint generation function
 function generatePasswordHint() {
     const output = document.getElementById('generator-output');
     output.innerText = "Generating hint...";
@@ -1908,7 +1843,6 @@ function generatePasswordHint() {
     }, 800);
 }
 
-// Scanning sequence animation variables (Page 2)
 const texts = [
     "Connecting to bestie.dimag😁...",
     "no dimag found.......😱😝",
@@ -1934,7 +1868,6 @@ function startScanning() {
             n++;
             setTimeout(writeText, 900);
         } else {
-            // Completed typing log list
             document.getElementById('hack-cursor').style.display = 'none';
             box.innerHTML += '<br><span style="color:#64ffda;">> SYSTEM DECRYPTED SUCCESSFULLY.</span><br>';
             box.innerHTML += '<span style="color:#64ffda;">> REDIRECTING TO SURPRISE...</span>';
@@ -1942,7 +1875,6 @@ function startScanning() {
             triggerGlitterBurst(65);
             
             setTimeout(() => {
-                // Transition to main Birthday Celebration Homepage
                 hideAllPages();
                 document.getElementById('page1').classList.add('active');
                 initVideoSparks();
@@ -1953,7 +1885,6 @@ function startScanning() {
     writeText();
 }
 
-// Page switching system
 let page8Interval = null;
 let page9Interval = null;
 
@@ -1983,7 +1914,6 @@ function showPage2() {
     setTimeout(updateCarousel, 50);
 }
 
-// Dynamic Video Navigation setup
 function showPage3() {
     hideAllPages();
     document.getElementById('page3').classList.add('active');
@@ -2108,7 +2038,6 @@ function showPage9() {
     }, 1200);
 }
 
-// Carousel Functionality for GIFs (Page 4)
 let currentGifIndex = 0;
 const totalGifs = document.querySelectorAll('#gifTrack .gif-card').length;
 
@@ -2139,7 +2068,6 @@ function nextGif() {
     updateCarousel();
 }
 
-// Carousel Functionality for Videos (Page 5)
 let currentVideoIndex = 0;
 const totalVideos = document.querySelectorAll('#videoTrack .video-card').length;
 
@@ -2189,7 +2117,6 @@ window.addEventListener('resize', () => {
     }
 });
 
-// Envelope open sequence (Page 6)
 let envelopeOpened = false;
 function openEnvelope() {
     if(!envelopeOpened) {
@@ -2200,7 +2127,6 @@ function openEnvelope() {
     }
 }
 
-// Next letter card (With Card Swipe Animation)
 let currentLetter = 0;
 const letters = document.querySelectorAll('.letter');
 function nextLetter(e) {
@@ -2222,7 +2148,6 @@ function nextLetter(e) {
     }
 }
 
-// ===== SCRATCH CARD FUNCTIONALITY =====
 let isDrawing = false;
 let lastX = 0;
 let lastY = 0;
@@ -2294,7 +2219,6 @@ function startScratch(e) {
     isDrawing = true;
 }
 
-// Scratch drawing tracking
 function scratch(e) {
     if (!isDrawing) return;
     const canvas = document.getElementById('scratchCanvas');
@@ -2381,7 +2305,6 @@ function revealScratchCard() {
     }, 500);
 }
 
-// Calculate scratch density
 function checkScratchPercentage() {
     if (scratchFinished) return;
     const canvas = document.getElementById('scratchCanvas');
@@ -2412,7 +2335,6 @@ function closeScratchModalAndProceed() {
     }, 300);
 }
 
-// ===== PAGE 8: CAKE BLOWOUT UTILITY =====
 function blowCandle() {
     const flame = document.getElementById('cakeFlame');
     const smoke = document.getElementById('cakeSmoke');
@@ -2440,7 +2362,6 @@ function blowCandle() {
     }
 }
 
-// ===== PAGE 9: DUAS & PLAYFUL THOUGHTS JAR DYNAMICS =====
 const bestieDuas = [
     {
         dua: "Allah kare tum Happy Birthday, my bestie. 💕I hope this year brings you endless happiness, success, and beautiful memories that stay with you forever. ke har raste me kamyab raho, bohot khush raho aur tumhara dimaag hamesha sukoon me rahe.",
@@ -2512,7 +2433,6 @@ function shakeDuaJar() {
     }, 700);
 }
 
-// Page 10 Interactive Surprise Storm Release (Balloons, Retro polaroids, stars, and hearts)
 function triggerSurpriseBurst() {
     triggerGlitterBurst(65);
     deployBalloons(10);
@@ -2534,7 +2454,6 @@ function triggerSurpriseBurst() {
     }
 }
 
-// Dynamically generate and animate floating CSS balloons
 function deployBalloons(count) {
     const colors = ['#ff4081', '#64ffda', '#00e5ff', '#ffd700', '#ab47bc', '#ff7043'];
     for (let i = 0; i < count; i++) {
@@ -2560,7 +2479,6 @@ function deployBalloons(count) {
     }
 }
 
-// Dynamically generate and animate floating stars and hearts
 function deployFloatingSparks(count) {
     const sparks = ['💖', '⭐', '✨', '🎈', '🎉'];
     for (let i = 0; i < count; i++) {
@@ -2579,7 +2497,6 @@ function deployFloatingSparks(count) {
     }
 }
 
-// Dynamically generate and animate floating retro polaroid bestie memories
 function deployRetroCards(count) {
     const cardData = [
         { text: "Crime Partner", emoji: "🤝" },
@@ -2609,7 +2526,6 @@ function deployRetroCards(count) {
     }
 }
 
-// Gifts Drawer Interaction
 function openGiftModal() {
     const modal = document.getElementById('gift-modal');
     if (modal) {
@@ -2630,7 +2546,6 @@ function closeGiftModal() {
     }
 }
 
-// Custom function to claim and display visual gifts (with hardcoded images and captions)
 function claimVisualGift(name, caption, imageUrl, stickerEmoji) {
     triggerGlitterBurst(45);
     
@@ -2667,22 +2582,56 @@ function claimVisualGift(name, caption, imageUrl, stickerEmoji) {
     deployFloatingSparks(10);
 }
 
-// Updated Age Calculator aligned with Pakistan Standard Time (PKT - UTC+5)
 function calculateAge() {
-    // Birth date set to Jully 22, 2007 at 00:00:00 PKT (UTC+5)
-    const birthDate = new Date("2007-07-22T00:00:00+05:00");
-    const now = new Date();
-    
-    // Calculate difference in milliseconds
-    const diff = Math.max(0, now - birthDate);
 
-    const years = Math.floor(diff / (1000 * 60 * 60 * 24 * 365.25));
-    const months = Math.floor((diff % (1000 * 60 * 60 * 24 * 365.25)) / (1000 * 60 * 60 * 24 * 30.4375));
-    const weeks = Math.floor((diff % (1000 * 60 * 60 * 24 * 30.4375)) / (1000 * 60 * 60 * 24 * 7));
-    const days = Math.floor((diff % (1000 * 60 * 60 * 24 * 7)) / (1000 * 60 * 60 * 24));
-    const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-    const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
-    const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+    // Pakistan Time (UTC+5)
+    const now = new Date();
+    const pktNow = new Date(
+        now.toLocaleString("en-US", { timeZone: "Asia/Karachi" })
+    );
+
+    const birthDate = new Date(2007, 6, 22, 0, 0, 0); // 22 July 2007 12:00 AM
+
+    // Current year's birthday (12:00 AM)
+    const thisYearBirthday = new Date(
+        pktNow.getFullYear(),
+        6,
+        22,
+        0,
+        0,
+        0
+    );
+
+    let years;
+
+    if (pktNow >= thisYearBirthday) {
+        // Birthday has arrived
+        years = pktNow.getFullYear() - 2007;
+    } else {
+        // Birthday not yet arrived
+        years = pktNow.getFullYear() - 2007 - 1;
+    }
+
+    let months = 0;
+    let weeks = 0;
+    let days = 0;
+
+    let hours = pktNow.getHours();
+    let minutes = pktNow.getMinutes();
+    let seconds = pktNow.getSeconds();
+
+    // Exactly at birthday (22 July 12:00:00 AM)
+    if (
+        pktNow.getMonth() === 6 &&
+        pktNow.getDate() === 22 &&
+        hours === 0 &&
+        minutes === 0 &&
+        seconds === 0
+    ) {
+        hours = 0;
+        minutes = 0;
+        seconds = 0;
+    }
 
     const timeUnits = [
         { label: "Years", value: years },
@@ -2695,14 +2644,16 @@ function calculateAge() {
     ];
 
     const container = document.getElementById("age-container");
+
     if (container) {
         container.innerHTML = "";
+
         timeUnits.forEach(unit => {
             const box = document.createElement("div");
             box.className = "age-box";
             box.innerHTML = `
                 <span>${unit.value}</span>
-                <span style="font-size: 10px; font-weight: normal; margin-top: 3px;">${unit.label}</span>
+                <span style="font-size:10px;margin-top:3px;">${unit.label}</span>
             `;
             container.appendChild(box);
         });
@@ -2710,7 +2661,6 @@ function calculateAge() {
 }
 setInterval(calculateAge, 1000);
 
-// Particles background generator
 function createParticles() {
     const container = document.getElementById('particles');
     if (!container) return;
@@ -2727,7 +2677,6 @@ function createParticles() {
 }
 setInterval(createParticles, 180);
 
-// Initialize event listeners on video elements for play interaction spark triggers
 function initVideoSparks() {
     const videos = document.querySelectorAll('#videoTrack video');
     videos.forEach(video => {
